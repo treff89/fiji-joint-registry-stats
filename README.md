@@ -12,3 +12,7 @@ approved, de-identified, aggregate statistics and the annual report.
 > The statistics currently shown are **synthetic demonstration data**.
 
 Website: https://treff89.github.io/fiji-joint-registry-stats/
+
+## Licence
+
+[GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0).
